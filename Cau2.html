@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <h1>giải quyết bài toán FiZZBuzz và tính tổng tích lũy</h1>  
+  <script> 
+  const n = 10;
+  let sum=0;
+    for (let i=1  ; i  <= 50 ; i++) {
+       if(n% 3===0) {
+        console.log("Fizz");
+        sum += i
+        
+       }else if(n% 5 === 0){
+        console.log("Buzz");
+        
+       }else if(n% 3===0 && n% 5===0){
+        console.log("FizzBuzz");
+        
+       }else{
+        console.log(i);
+        
+       }
+    }
+
+  </script>
+</body>
+</html>
